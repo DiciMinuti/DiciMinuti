@@ -2,24 +2,23 @@
 
 **[Portfolio · Try all five demos](https://diciminuti.github.io/)**
 
+[![Open my portfolio to explore FI3LD, File Views, Split, Map, Gestures and Git file history](portfolio.png)](https://diciminuti.github.io/)
+
 I’m the founder and developer of [FI3LD](https://fi3ldalpha.com), a workspace for writing, coding and organizing files. I work across the interface and the backend with TypeScript, React, Next.js and PostgreSQL.
 
 [LinkedIn](https://www.linkedin.com/in/diego-minguez/) · [Watch the two-minute demo](https://www.linkedin.com/feed/update/urn:li:activity:7539004288933490689/) · [Ver la demo en español](https://www.linkedin.com/feed/update/urn:li:activity:7539003520050569216/)
 
 ## Open source
 
-Start with [File Views](https://github.com/fi3ld-org/file-views). Open the same file twice, edit the introduction on one side and keep the checklist visible on the other. The two editors share every word. Each remembers its own selection and scroll position.
+These five projects grew out of [FI3LD](https://github.com/fi3ld-org). Each includes a working example, source code and tests.
 
-[![File Views example with two editors showing different parts of a release checklist](https://raw.githubusercontent.com/fi3ld-org/file-views/main/docs/preview.png)](https://github.com/fi3ld-org/file-views)
-
-The example brings together four libraries I extracted from [FI3LD](https://github.com/fi3ld-org). Each has a separate demo you can run locally.
-
-| Project | Try it |
+| Source code | Try a demo |
 | --- | --- |
-| [Split](https://github.com/fi3ld-org/split) · React | Edit a manuscript in two panes with independent scroll positions. |
-| [Map](https://github.com/fi3ld-org/map) · TypeScript | Find a tree species inside a collapsed branch of a botanical guide. |
-| [Gestures](https://github.com/fi3ld-org/gestures) · DOM | Reorder a mixtape and press Escape to cancel a drag. |
-| [Git file history](https://github.com/fi3ld-org/git) · Node.js | Try a new palette on a separate Git branch and restore an earlier version. |
+| [File Views](https://github.com/fi3ld-org/file-views) · TypeScript | [Edit one file in several panes](https://diciminuti.github.io/#file-views) |
+| [Split](https://github.com/fi3ld-org/split) · React | [Resize a workspace with up to four panes](https://diciminuti.github.io/#split) |
+| [Map](https://github.com/fi3ld-org/map) · TypeScript | [Explore a botanical atlas](https://diciminuti.github.io/#map) |
+| [Gestures](https://github.com/fi3ld-org/gestures) · DOM | [Reorder a mixtape by mouse, touch or keyboard](https://diciminuti.github.io/#gestures) |
+| [Git file history](https://github.com/fi3ld-org/git) · Node.js | [Test a color palette on a separate branch](https://diciminuti.github.io/#git) |
 
 ## Other work
 
