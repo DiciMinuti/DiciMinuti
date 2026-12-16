@@ -1,12 +1,12 @@
 # Diego Mínguez de León
 
+**[Portfolio · Try all five demos](https://diciminuti.github.io/)**
+
 I’m the founder and developer of [FI3LD](https://fi3ldalpha.com), a workspace for writing, coding and organizing files. I work across the interface and the backend with TypeScript, React, Next.js and PostgreSQL.
 
 [LinkedIn](https://www.linkedin.com/in/diego-minguez/) · [Watch the two-minute demo](https://www.linkedin.com/feed/update/urn:li:activity:7539004288933490689/) · [Ver la demo en español](https://www.linkedin.com/feed/update/urn:li:activity:7539003520050569216/)
 
 ## Open source
-
-**[Try all five demos in your browser](https://diciminuti.github.io/)**
 
 Start with [File Views](https://github.com/fi3ld-org/file-views). Open the same file twice, edit the introduction on one side and keep the checklist visible on the other. The two editors share every word. Each remembers its own selection and scroll position.
 
