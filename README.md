@@ -6,6 +6,8 @@ I’m the founder and developer of [FI3LD](https://fi3ldalpha.com), a workspace 
 
 ## Open source
 
+**[Try all five demos in your browser](https://diciminuti.github.io/)**
+
 Start with [File Views](https://github.com/fi3ld-org/file-views). Open the same file twice, edit the introduction on one side and keep the checklist visible on the other. The two editors share every word. Each remembers its own selection and scroll position.
 
 [![File Views example with two editors showing different parts of a release checklist](https://raw.githubusercontent.com/fi3ld-org/file-views/main/docs/preview.png)](https://github.com/fi3ld-org/file-views)
